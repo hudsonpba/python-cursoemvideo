@@ -1,0 +1,7 @@
+print ('===========================')
+print ('DESAFIO 01')
+print ('===========================')
+nome = input ('Qual seu nome ?')
+print ('Olá',nome,'! Prazer em te conhecer!')
+print ('===========================')
+print ('FIM DESAFIO 01')
